@@ -1,0 +1,65 @@
+/**
+ * Three signature contestant builds inspired by Embark Studios' THE FINALS.
+ */
+export const CLASS_DEFS = {
+  light: {
+    id: 'light',
+    label: 'LIGHT',
+    role: 'Scout / Flanker',
+    hp: 175,
+    walkSpeed: 9.4,
+    sprintSpeed: 13.0,
+    jumpVel: 9.5,
+    weaponName: 'M11-S SMG',
+    damage: 19,
+    wallDamage: 14,
+    fireRate: 0.062,
+    magSize: 38,
+    reloadTime: 1.0,
+    accent: 0x00e5ff,
+    specKey: 'Q',
+    specName: 'DASH',
+    specCooldown: 2.2,
+    desc: 'Ultra-fast flanker • High-RPM SMG • Evasive Dash'
+  },
+  medium: {
+    id: 'medium',
+    label: 'MEDIUM',
+    role: 'Balanced / Anchor',
+    hp: 250,
+    walkSpeed: 7.4,
+    sprintSpeed: 10.6,
+    jumpVel: 8.9,
+    weaponName: 'AKM-X RIFLE',
+    damage: 27,
+    wallDamage: 28,
+    fireRate: 0.098,
+    magSize: 30,
+    reloadTime: 1.2,
+    accent: 0xff2e4c,
+    specKey: 'Q',
+    specName: 'HEAL PULSE',
+    specCooldown: 5.5,
+    desc: 'All-round anchor • Punchy Rifle • Self-Heal Surge'
+  },
+  heavy: {
+    id: 'heavy',
+    label: 'HEAVY',
+    role: 'Tank / Demolition',
+    hp: 325,
+    walkSpeed: 5.9,
+    sprintSpeed: 8.5,
+    jumpVel: 8.1,
+    weaponName: 'M60-H LMG',
+    damage: 30,
+    wallDamage: 42,
+    fireRate: 0.118,
+    magSize: 55,
+    reloadTime: 1.75,
+    accent: 0xffd12b,
+    specKey: 'Q',
+    specName: 'RPG BREACH',
+    specCooldown: 4.5,
+    desc: 'Armored tank • Heavy LMG • Wall-Breaker RPG'
+  }
+};
